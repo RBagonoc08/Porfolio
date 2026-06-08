@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhay Lanz C. Bagonoc - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <img src="profile.jpeg" alt="Rhay Lanz C. Bagonoc" class="profile-img">
+            <h1>Hi, I'm <span>Rhay Lanz C. Bagonoc</span></h1>
+            <p>Web Developer & Designer</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title fade-in">About Me</h2>
+        <div class="about-container fade-in">
+            <img src="profile.jpeg" alt="About Me" class="about-img">
+            <div class="about-text">
+                <p>I'm a passionate developer who loves building beautiful and functional websites. I enjoy turning complex problems into simple, elegant solutions.</p>
+                <p>With a strong eye for design and a love for clean code, I create experiences that users enjoy.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2 class="section-title fade-in">My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card fade-in">
+                <img src="project1.png" alt="Chippenana Company Profile" class="project-photo">
+                <div class="project-info">
+                    <h3>Chippenana Company Profile</h3>
+                    <p>A company profile website for Chippenana, a startup dedicated to sustainable and innovative solutions.</p>
+                    <div class="project-links">
+                        <a href="https://rbagonoc08.github.io/itpc-100-midterm-bagonoc/" target="_blank">Live Demo</a>
+                        <a href="https://github.com/RBagonoc08/itpc-100-midterm-bagonoc" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card fade-in">
+                <img src="project2.png" alt="ASSCAT Announcement Board" class="project-photo">
+                <div class="project-info">
+                    <h3>ASSCAT Announcement Board</h3>
+                    <p>A dynamic announcement board web app for posting and managing school announcements in real time.</p>
+                    <div class="project-links">
+                        <a href="https://rbagonoc08.github.io/-The-ASSCAT-Announcement-Board-/" target="_blank">Live Demo</a>
+                        <a href="https://github.com/RBagonoc08/-The-ASSCAT-Announcement-Board-" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card fade-in">
+                <img src="project3.png" alt="VGD Project" class="project-photo">
+                <div class="project-info">
+                    <h3>VGD Project</h3>
+                    <p>A creative video game design project showcased on TikTok and hosted on GitHub.</p>
+                    <div class="project-links">
+                        <a href="https://vt.tiktok.com/ZSQYWAU2a/" target="_blank">Live Demo</a>
+                        <a href="https://github.com/RBagonoc08/VGD" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title fade-in">Skills</h2>
+        <div class="skills-grid">
+            <div class="skill fade-in">HTML</div>
+            <div class="skill fade-in">CSS</div>
+            <div class="skill fade-in">JavaScript</div>
+            <div class="skill fade-in">Video Editing</div>
+            <div class="skill fade-in">Photo Shop</div>
+            <div class="skill fade-in">UI/UX Design</div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title fade-in">Get In Touch</h2>
+        <p style="text-align:center; color:#a0a0a0; margin-bottom:2rem;">I'm currently open for new opportunities.</p>
+        <div class="contact-info fade-in">
+            <div class="contact-item">📧 <a href="mailto:rbagonoc82@adssu.edu.ph">rbagonoc82@adssu.edu.ph</a></div>
+            <div class="contact-item">🐙 <a href="https://github.com/RBagonoc08" target="_blank">GitHub</a></div>
+            <div class="contact-item">📱 <a href="tel:09946793285">09946793285</a></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made with ❤️ | © 2026 Rhay Lanz C. Bagonoc</p>
+    </footer>
+
+    <!-- Lightbox Overlay -->
+    <div id="lightbox">
+        <span id="lightbox-close">✕</span>
+        <img id="lightbox-img" src="" alt="Full Preview">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
