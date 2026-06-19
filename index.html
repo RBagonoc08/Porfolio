@@ -3,106 +3,216 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rhay Lanz C. Bagonoc - Portfolio</title>
+    <title>Rhay Lanz C. Bagonoc — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <nav>
-        <div class="logo">Portfolio</div>
+    <nav id="navbar">
+        <div class="logo"><span class="logo-bracket">&lt;</span>RLB<span class="logo-bracket">/&gt;</span></div>
         <ul class="nav-links" id="navLinks">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#home" class="nav-link active-link" data-section="home"><span class="nav-num">01</span>home</a></li>
+            <li><a href="#about" class="nav-link" data-section="about"><span class="nav-num">02</span>about</a></li>
+            <li><a href="#projects" class="nav-link" data-section="projects"><span class="nav-num">03</span>projects</a></li>
+            <li><a href="#skills" class="nav-link" data-section="skills"><span class="nav-num">04</span>skills</a></li>
+            <li><a href="#contact" class="nav-link" data-section="contact"><span class="nav-num">05</span>contact</a></li>
         </ul>
-        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <div class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </div>
     </nav>
 
     <section class="hero" id="home">
+        <div class="hero-grid"></div>
         <div class="hero-content">
-            <img src="profile.jpeg" alt="Rhay Lanz C. Bagonoc" class="profile-img">
-            <h1>Hi, I'm <span>Rhay Lanz C. Bagonoc</span></h1>
-            <p>Web Developer & Designer</p>
-            <a href="#projects" class="btn">View My Work</a>
+            <div class="hero-left fade-in">
+                <p class="hero-tag">$ status --available</p>
+                <h1>Rhay Lanz C.<br><span>Bagonoc</span></h1>
+                <div class="hero-role">
+                    <span class="role-prefix">&gt;</span>
+                    <span id="typedRole"></span><span class="cursor">_</span>
+                </div>
+                <p class="hero-desc">I build clean, functional websites — turning complex problems into simple, elegant interfaces.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+                </div>
+            </div>
+
+            <div class="hero-right fade-in">
+                <div class="terminal-window">
+                    <div class="terminal-bar">
+                        <div class="terminal-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <span class="terminal-title">guest@rlb-portfolio: ~</span>
+                    </div>
+                    <div class="terminal-body" id="terminalBody">
+                        <p class="t-line"><span class="t-prompt">$</span> whoami</p>
+                        <p class="t-out">rhay_lanz_bagonoc</p>
+                        <p class="t-line"><span class="t-prompt">$</span> cat role.txt</p>
+                        <p class="t-out">Web Developer &amp; Designer</p>
+                        <p class="t-line"><span class="t-prompt">$</span> ls projects/</p>
+                        <p class="t-out t-list">chippenana/&nbsp;&nbsp;asscat-board/&nbsp;&nbsp;vgd-project/</p>
+                        <p class="t-line"><span class="t-prompt">$</span> <span class="t-blink">█</span></p>
+                    </div>
+                </div>
+                <img src="profile.jpeg" alt="Rhay Lanz C. Bagonoc" class="profile-img">
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>scroll</span>
+            <div class="scroll-line"></div>
         </div>
     </section>
 
     <section id="about">
-        <h2 class="section-title fade-in">About Me</h2>
+        <h2 class="section-title fade-in"><span class="title-num">02.</span> About Me</h2>
         <div class="about-container fade-in">
-            <img src="profile.jpeg" alt="About Me" class="about-img">
+            <div class="about-img-wrap">
+                <img src="profile.jpeg" alt="About Me" class="about-img">
+                <div class="about-img-frame"></div>
+            </div>
             <div class="about-text">
                 <p>I'm a passionate developer who loves building beautiful and functional websites. I enjoy turning complex problems into simple, elegant solutions.</p>
-                <p>With a strong eye for design and a love for clean code, I create experiences that users enjoy.</p>
+                <p>With a strong eye for design and a love for clean code, I create experiences that users genuinely enjoy.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-num" data-count="3">0</span>
+                        <span class="stat-label">Projects Shipped</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-count="6">0</span>
+                        <span class="stat-label">Core Skills</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-count="100">0</span>
+                        <span class="stat-label">% Committed</span>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
     <section class="projects" id="projects">
-        <h2 class="section-title fade-in">My Projects</h2>
-        <div class="project-grid">
-            <div class="project-card fade-in">
-                <img src="project1.png" alt="Chippenana Company Profile" class="project-photo">
+        <h2 class="section-title fade-in"><span class="title-num">03.</span> My Projects</h2>
+
+        <div class="filter-tabs fade-in" id="filterTabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Apps</button>
+            <button class="filter-btn" data-filter="creative">Creative</button>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+            <div class="project-card fade-in" data-category="web">
+                <div class="project-photo-wrap">
+                    <img src="project1.png" alt="Chippenana Company Profile" class="project-photo">
+                    <div class="project-overlay"><span>🔍 Click to preview</span></div>
+                </div>
                 <div class="project-info">
+                    <div class="project-tag">company profile</div>
                     <h3>Chippenana Company Profile</h3>
                     <p>A company profile website for Chippenana, a startup dedicated to sustainable and innovative solutions.</p>
                     <div class="project-links">
-                        <a href="https://rbagonoc08.github.io/itpc-100-midterm-bagonoc/" target="_blank">Live Demo</a>
-                        <a href="https://github.com/RBagonoc08/itpc-100-midterm-bagonoc" target="_blank">GitHub</a>
+                        <a href="https://rbagonoc08.github.io/itpc-100-midterm-bagonoc/" target="_blank" rel="noopener">Live Demo ↗</a>
+                        <a href="https://github.com/RBagonoc08/itpc-100-midterm-bagonoc" target="_blank" rel="noopener">GitHub ↗</a>
                     </div>
                 </div>
             </div>
-            <div class="project-card fade-in">
-                <img src="project2.png" alt="ASSCAT Announcement Board" class="project-photo">
+
+            <div class="project-card fade-in" data-category="web">
+                <div class="project-photo-wrap">
+                    <img src="project2.png" alt="ASSCAT Announcement Board" class="project-photo">
+                    <div class="project-overlay"><span>🔍 Click to preview</span></div>
+                </div>
                 <div class="project-info">
+                    <div class="project-tag">web app</div>
                     <h3>ASSCAT Announcement Board</h3>
                     <p>A dynamic announcement board web app for posting and managing school announcements in real time.</p>
                     <div class="project-links">
-                        <a href="https://rbagonoc08.github.io/-The-ASSCAT-Announcement-Board-/" target="_blank">Live Demo</a>
-                        <a href="https://github.com/RBagonoc08/-The-ASSCAT-Announcement-Board-" target="_blank">GitHub</a>
+                        <a href="https://rbagonoc08.github.io/-The-ASSCAT-Announcement-Board-/" target="_blank" rel="noopener">Live Demo ↗</a>
+                        <a href="https://github.com/RBagonoc08/-The-ASSCAT-Announcement-Board-" target="_blank" rel="noopener">GitHub ↗</a>
                     </div>
                 </div>
             </div>
-            <div class="project-card fade-in">
-                <img src="project3.png" alt="VGD Project" class="project-photo">
+
+            <div class="project-card fade-in" data-category="creative">
+                <div class="project-photo-wrap">
+                    <img src="project3.png" alt="VGD Project" class="project-photo">
+                    <div class="project-overlay"><span>🔍 Click to preview</span></div>
+                </div>
                 <div class="project-info">
+                    <div class="project-tag">game design</div>
                     <h3>VGD Project</h3>
                     <p>A creative video game design project showcased on TikTok and hosted on GitHub.</p>
                     <div class="project-links">
-                        <a href="https://vt.tiktok.com/ZSQYWAU2a/" target="_blank">Live Demo</a>
-                        <a href="https://github.com/RBagonoc08/VGD" target="_blank">GitHub</a>
+                        <a href="https://vt.tiktok.com/ZSQYWAU2a/" target="_blank" rel="noopener">Live Demo ↗</a>
+                        <a href="https://github.com/RBagonoc08/VGD" target="_blank" rel="noopener">GitHub ↗</a>
                     </div>
                 </div>
             </div>
         </div>
+
+        <p class="filter-empty" id="filterEmpty" hidden>No projects in this category yet.</p>
     </section>
 
     <section id="skills">
-        <h2 class="section-title fade-in">Skills</h2>
+        <h2 class="section-title fade-in"><span class="title-num">04.</span> Skills</h2>
         <div class="skills-grid">
-            <div class="skill fade-in">HTML</div>
-            <div class="skill fade-in">CSS</div>
-            <div class="skill fade-in">JavaScript</div>
-            <div class="skill fade-in">Video Editing</div>
-            <div class="skill fade-in">Photo Shop</div>
-            <div class="skill fade-in">UI/UX Design</div>
+            <div class="skill fade-in" data-level="90" style="--i:0">
+                <div class="skill-top"><span class="skill-name">HTML</span><span class="skill-pct">90%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill fade-in" data-level="85" style="--i:1">
+                <div class="skill-top"><span class="skill-name">CSS</span><span class="skill-pct">85%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill fade-in" data-level="75" style="--i:2">
+                <div class="skill-top"><span class="skill-name">JavaScript</span><span class="skill-pct">75%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill fade-in" data-level="80" style="--i:3">
+                <div class="skill-top"><span class="skill-name">Video Editing</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill fade-in" data-level="80" style="--i:4">
+                <div class="skill-top"><span class="skill-name">Photoshop</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
+            <div class="skill fade-in" data-level="78" style="--i:5">
+                <div class="skill-top"><span class="skill-name">UI/UX Design</span><span class="skill-pct">78%</span></div>
+                <div class="skill-bar"><div class="skill-fill"></div></div>
+            </div>
         </div>
     </section>
 
     <section class="contact" id="contact">
-        <h2 class="section-title fade-in">Get In Touch</h2>
-        <p style="text-align:center; color:#a0a0a0; margin-bottom:2rem;">I'm currently open for new opportunities.</p>
+        <h2 class="section-title fade-in"><span class="title-num">05.</span> Get In Touch</h2>
+        <p class="contact-sub fade-in">I'm currently open for new opportunities.</p>
         <div class="contact-info fade-in">
-            <div class="contact-item">📧 <a href="mailto:rbagonoc82@adssu.edu.ph">rbagonoc82@adssu.edu.ph</a></div>
-            <div class="contact-item">🐙 <a href="https://github.com/RBagonoc08" target="_blank">GitHub</a></div>
-            <div class="contact-item">📱 <a href="tel:09946793285">09946793285</a></div>
+            <a class="contact-item" href="mailto:rbagonoc82@adssu.edu.ph">
+                <span class="contact-icon">✉</span>
+                <span>rbagonoc82@adssu.edu.ph</span>
+            </a>
+            <a class="contact-item" href="https://github.com/RBagonoc08" target="_blank" rel="noopener">
+                <span class="contact-icon">⌥</span>
+                <span>GitHub</span>
+            </a>
+            <a class="contact-item" href="tel:09946793285">
+                <span class="contact-icon">☎</span>
+                <span>0994 679 3285</span>
+            </a>
         </div>
+        <button class="copy-email-btn fade-in" id="copyEmailBtn" data-email="rbagonoc82@adssu.edu.ph">Copy email address</button>
     </section>
 
     <footer>
-        <p>Made with ❤️ | © 2026 Rhay Lanz C. Bagonoc</p>
+        <p>Made with ❤ &nbsp;|&nbsp; © 2026 Rhay Lanz C. Bagonoc</p>
+        <button id="backToTop" aria-label="Back to top">↑</button>
     </footer>
 
     <!-- Lightbox Overlay -->
@@ -110,6 +220,9 @@
         <span id="lightbox-close">✕</span>
         <img id="lightbox-img" src="" alt="Full Preview">
     </div>
+
+    <!-- Toast -->
+    <div id="toast"></div>
 
     <script src="script.js"></script>
 </body>
